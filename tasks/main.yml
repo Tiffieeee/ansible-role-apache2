@@ -1,0 +1,8 @@
+- name: Installeer php en php-mysql
+  apt:
+    name:
+      - php
+      - php-mysql
+    state: present
+    update_cache: yes
+  notify: restarten apache2
